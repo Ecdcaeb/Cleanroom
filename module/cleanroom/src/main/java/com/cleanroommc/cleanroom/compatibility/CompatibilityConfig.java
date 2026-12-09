@@ -110,6 +110,9 @@ public final class CompatibilityConfig {
         @Config.Comment({ "Patch XaeroPlus", "https://www.curseforge.com/minecraft/mc-mods/xaeroplus" })
         public boolean xaeroPlus = true;
 
+        @Config.Comment({ "BnB Gaming Core", "https://www.curseforge.com/minecraft/mc-mods/bnbgamingcore" })
+        public boolean bnbGamingCore = true;
+
         private Mods() { }
 
     }
